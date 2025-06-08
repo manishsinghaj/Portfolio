@@ -21,7 +21,7 @@ const About: React.FC = () => {
                 <img
                   src="src/img.jpg"
                   alt="Manish Singh"
-                  className="rounded-lg shadow-md w-full h-auto" // Added styling for the image
+                  className="rounded-lg shadow-md max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto"
                 />
               </div>
               <p>
