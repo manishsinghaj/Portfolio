@@ -45,8 +45,8 @@ const Hero: React.FC = () => {
               <ArrowDown size={20} />
             </button>
             <a 
-              href="/Manish_Singh_Resume.pdf" // Path to your resume in the public folder
-              download="Manish_Singh_Resume.pdf" // Suggested filename for download
+              href="src/ManishSinghResume.pdf" // Path to your resume in the public folder
+              download="ManishSinghResume.pdf" // Suggested filename for download
               className="border-2 border-blue-400 text-blue-400 px-8 py-3 rounded-lg hover:bg-blue-400 hover:text-white transition-all duration-300 transform hover:scale-105 font-semibold"
             >
               Download Resume
