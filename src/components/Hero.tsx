@@ -44,9 +44,13 @@ const Hero: React.FC = () => {
               Explore My Work
               <ArrowDown size={20} />
             </button>
-            <button className="border-2 border-blue-400 text-blue-400 px-8 py-3 rounded-lg hover:bg-blue-400 hover:text-white transition-all duration-300 transform hover:scale-105 font-semibold">
+            <a 
+              href="/Manish_Singh_Resume.pdf" // Path to your resume in the public folder
+              download="Manish_Singh_Resume.pdf" // Suggested filename for download
+              className="border-2 border-blue-400 text-blue-400 px-8 py-3 rounded-lg hover:bg-blue-400 hover:text-white transition-all duration-300 transform hover:scale-105 font-semibold"
+            >
               Download Resume
-            </button>
+            </a>
           </div>
 
           {/* Contact Links */}
