@@ -16,6 +16,14 @@ const About: React.FC = () => {
           {/* Left Column - Professional Story */}
           <div className="space-y-6">
             <div className="prose prose-lg text-slate-700">
+              {/* Add Image Here */}
+              <div className="mb-4">
+                <img
+                  src="src/img.jpg"
+                  alt="Manish Singh"
+                  className="rounded-lg shadow-md w-full h-auto" // Added styling for the image
+                />
+              </div>
               <p>
                 I'm Manish Singh, a passionate AI/ML Engineer and Software Developer currently pursuing my Bachelor of Engineering in Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning at Vidyavardhaka College of Engineering, Mysore.
               </p>
