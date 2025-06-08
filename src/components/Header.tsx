@@ -55,10 +55,14 @@ const Header: React.FC = () => {
                 {item.label}
               </button>
             ))}
-            <button className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors flex items-center gap-2">
+            <a 
+              href="src/ManishSinghResume.pdf" // Path to your resume in the public folder
+              download="ManishSinghResume.pdf" // Suggested filename for download
+              className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors flex items-center gap-2"
+            >
               <Download size={16} />
               Resume
-            </button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
