@@ -48,8 +48,8 @@ const Contact: React.FC = () => {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/manishsingh",
-      href: "https://linkedin.com/in/manishsingh"
+      value: "linkedin.com/in/manishsingh2003",
+      href: "https://www.linkedin.com/in/manishsingh2003/"
     }
   ];
 
