@@ -7,12 +7,12 @@ const Footer: React.FC = () => {
   const socialLinks = [
     {
       icon: Github,
-      href: "https://github.com/manishsingh",
+      href: "https://github.com/manishsinghaj",
       label: "GitHub"
     },
     {
       icon: Linkedin,
-      href: "https://linkedin.com/in/manishsingh",
+      href: "https://www.linkedin.com/in/manishsingh2003/",
       label: "LinkedIn"
     },
     {
