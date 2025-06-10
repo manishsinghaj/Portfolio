@@ -20,7 +20,7 @@ const Projects: React.FC = () => {
         "Annotated dataset with Roboflow-generated bounding boxes for object detection",
         "Applied YOLOv11 achieving efficient and robust object localization"
       ],
-      githubUrl: "#",
+      githubUrl: "https://github.com/manishsinghaj/Smart_Shopping_cart/tree/main",
       liveUrl: "#",
       status: "completed"
     },
@@ -39,7 +39,7 @@ const Projects: React.FC = () => {
         "Advanced prompt engineering and vector database implementation",
         "Context-aware response validation system"
       ],
-      githubUrl: "#",
+      githubUrl: "https://github.com/manishsinghaj/RAG_ChatBot",
       liveUrl: "#",
       status: "completed"
     },
@@ -58,7 +58,7 @@ const Projects: React.FC = () => {
         "Robust image preprocessing pipeline",
         "User-friendly interface for attendance management"
       ],
-      githubUrl: "#",
+      githubUrl: "https://github.com/manishsinghaj/Real-time-Face-Recognition-and-Attendance-System",
       liveUrl: "#",
       status: "completed"
     }

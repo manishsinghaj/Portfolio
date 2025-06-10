@@ -61,10 +61,10 @@ const Hero: React.FC = () => {
             <a href="tel:+919141409689" className="text-slate-400 hover:text-blue-400 transition-colors transform hover:scale-110">
               <Phone size={24} />
             </a>
-            <a href="https://linkedin.com/in/manishsingh" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-400 transition-colors transform hover:scale-110">
+            <a href="https://linkedin.com/in/manishsingh2003/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-400 transition-colors transform hover:scale-110">
               <Linkedin size={24} />
             </a>
-            <a href="https://github.com/manishsingh" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-400 transition-colors transform hover:scale-110">
+            <a href="https://github.com/manishsinghaj" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-400 transition-colors transform hover:scale-110">
               <Github size={24} />
             </a>
           </div>

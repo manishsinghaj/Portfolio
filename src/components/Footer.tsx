@@ -48,8 +48,8 @@ const Footer: React.FC = () => {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Brand & Description */}
           <div className="space-y-4">
-            <h3 className="text-2x2 font-bold">Manish Singh</h3>
-            <p className="text-slate-400 leading-relaxed">
+            <h3 className="text-2x1 font-bold">Manish Singh</h3>
+            <p className="text-slate-400 leading-relaxed ">
               AI/ML Engineer passionate about creating intelligent solutions through 
               Machine Learning, Computer Vision, and GenAI technologies.
             </p>
