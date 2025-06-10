@@ -19,7 +19,7 @@ const About: React.FC = () => {
               {/* Add Image Here */}
               <div className="mb-4">
                 <img
-                  src= "src/img.jpg"
+                  src= "/img.jpg"
                   alt="Manish Singh"
                   className="rounded-lg shadow-md max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg mx-auto"
                 />
