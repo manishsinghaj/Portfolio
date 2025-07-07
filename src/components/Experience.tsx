@@ -4,6 +4,21 @@ import { Calendar, MapPin, ExternalLink } from 'lucide-react';
 const Experience: React.FC = () => {
   const experiences = [
     {
+      title: "Associate Threat Analyst",
+      company: "Barracuda Networks",
+      period: "Present",
+      location: "Bangaloe (Hybrid)",
+      description: "Specialized in threat analysis to provide cybersecurity",
+      achievements: [
+        "Developed models for leveraging the power of DeepLearning Models to provide Cybersecurity",
+        "Working with the MLOps Team to orchestrate the ML development lifecycle",
+        "Analysing various challenges throughout the full ML lifecycle",
+        "Facilitating effective cross-team collaboration and maintained comprehensive code documentation"
+      ],
+      type: "Fulltime",
+      current: false
+    },
+    {
       title: "AI/ML Intern",
       company: "L&T Technology Services (LTTS)",
       period: "2024",
