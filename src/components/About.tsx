@@ -52,7 +52,7 @@ const About: React.FC = () => {
                 <div>
                   <h4 className="font-semibold text-slate-800">B.E. in Computer Science and Engineering (AI&ML)</h4>
                   <p className="text-slate-600">Vidyavardhaka College of Engineering, Mysore</p>
-                  <p className="text-slate-500">2021 - 2025 • CGPA: 8.44</p>
+                  <p className="text-slate-500">2021 - 2025 • CGPA: 8.51</p>
                 </div>
                 <div>
                   <h4 className="font-semibold text-slate-800">Pre-University (PCMCs)</h4>
@@ -71,7 +71,7 @@ const About: React.FC = () => {
                   </div>
                   <h3 className="font-semibold text-slate-800">Location</h3>
                 </div>
-                <p className="text-slate-600">Mysore, Karnataka, India</p>
+                <p className="text-slate-600">Bangalore, Karnataka, India</p>
               </div>
 
               <div className="bg-slate-50 p-6 rounded-xl">
